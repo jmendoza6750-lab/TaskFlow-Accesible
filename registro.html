@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - App Accesible</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <button onclick="document.body.classList.toggle('modo-oscuro')">Cambiar Contraste</button>
+        <h1>Formulario de Registro</h1>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form onsubmit="validar(event)" novalidate>
+            <div class="campo-formulario">
+                <label for="nombre">Nombre Completo (Obligatorio)</label>
+                <input type="text" id="nombre" aria-required="true" aria-describedby="error-nombre">
+                <span id="error-nombre" class="error-mensaje" role="alert">Por favor, escribe tu nombre.</span>
+            </div>
+            <button type="submit">Registrarse</button>
+        </form>
+        <p id="exito" style="display:none; color:green; font-weight:bold;">¡Registro completado con éxito!</p>
+    </main>
+    <script>
+        function validar(e) {
+            e.preventDefault();
+            let nombre = document.getElementById('nombre');
+            let error = document.getElementById('error-nombre');
+            let exito = document.getElementById('exito');
+            if(nombre.value.trim() === "") {
+                error.style.display = "block";
+                nombre.setAttribute("aria-invalid", "true");
+                exito.style.display = "none";
+            } else {
+                error.style.display = "none";
+                nombre.removeAttribute("aria-invalid");
+                exito.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>

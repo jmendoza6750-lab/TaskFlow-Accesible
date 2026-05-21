@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - App Accesible</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <button onclick="document.body.classList.toggle('modo-oscuro')">Cambiar Contraste</button>
+        <h1>Panel de Usuario</h1>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Tus Estadísticas</h2>
+        <table style="width:100%; border-collapse: collapse; border: 1px solid var(--borde);">
+            <caption>Métricas del sistema de accesibilidad</caption>
+            <thead>
+                <tr style="background:#005a9c; color:white;">
+                    <th scope="col" style="padding:10px;">Criterio</th>
+                    <th scope="col" style="padding:10px;">Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="padding:10px; border: 1px solid var(--borde);">Contraste de Color</td>
+                    <td style="padding:10px; border: 1px solid var(--borde);">Cumplido (AA)</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>

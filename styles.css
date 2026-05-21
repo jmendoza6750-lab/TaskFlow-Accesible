@@ -1,0 +1,45 @@
+:root {
+    --bg-principal: #ffffff;
+    --texto-principal: #1a1a1a;
+    --color-enfoque: #005a9c; 
+    --borde: #767676;
+    --exito: #006600;
+    --error: #cc0000;
+    --fuente: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-principal);
+    color: var(--texto-principal);
+    font-family: var(--fuente);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+body.modo-oscuro {
+    --bg-principal: #121212;
+    --texto-principal: #f5f5f5;
+    --color-enfoque: #ffbc00;
+}
+
+*:focus-visible {
+    outline: 4px solid var(--color-enfoque);
+    outline-offset: 4px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+a, button {
+    color: var(--texto-principal);
+    padding: 10px;
+}
+
+.campo-formulario { margin-bottom: 15px; }
+label { display: block; font-weight: bold; }
+input { width: 100%; padding: 10px; border: 2px solid var(--borde); }
+.error-mensaje { color: var(--error); display: none; font-weight: bold; }
